@@ -38,12 +38,6 @@ Looking for **Summer 2027 software engineering and AI/ML internships**.
 | [**NYC curb parking map**](https://github.com/ruhma-a/nyc-curb-parking-map) | Turns 1M+ NYC DOT parking-sign records into color-coded curb lines that show where parking is legal by time of day. | Python, PostGIS, FastAPI, Leaflet |
 | [**Hash vs. AVL benchmark**](https://github.com/ruhma-a/hash-vs-avl-benchmark) | C++ inventory library and benchmark suite; pruned AVL range queries run 7x faster than a vector scan. | C++ |
 
-## 📈 GitHub stats
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ruhma-a&show_icons=true&hide_border=true&include_all_commits=true&count_private=true" alt="Ruhma's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ruhma-a&layout=compact&hide_border=true&langs_count=8" alt="Top languages" />
-</p>
 
 ## 🌱 Currently
 
